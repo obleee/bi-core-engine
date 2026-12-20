@@ -1,0 +1,801 @@
+CustID,Gender,Age,Tenure,Contract,MonthlyCharges,TotalCharges,Complaints,Churn,HasComplaint
+C1001,Female,35,40,Month-to-month,39.61,1617.48,1,No,T
+C1002,Male,50,46,One year,64.25,2993.88,0,Yes,F
+C1003,Male,34,48,One year,57.82,2692.58,2,No,T
+C1004,Male,22,32,Month-to-month,60.45,1984.9,0,Yes,F
+C1005,Female,51,32,Month-to-month,44.74,1413.18,1,Yes,T
+C1006,Female,28,6,Month-to-month,61.19,362.62,2,Yes,T
+C1007,Male,43,46,One year,65.55,2986.23,1,No,T
+C1008,Female,38,27,Month-to-month,104.03,2816.34,2,No,T
+C1009,Male,37,30,One year,66.68,2091.37,0,No,F
+C1010,Female,42,52,Month-to-month,125.58,6208.27,1,Yes,T
+C1011,Female,45,20,Month-to-month,20.0,387.32,1,Yes,T
+C1012,Female,50,20,Month-to-month,81.84,1569.52,0,Yes,F
+C1013,Male,63,31,One year,74.92,2378.55,0,Yes,F
+C1014,Male,30,39,One year,33.42,1337.18,0,No,F
+C1015,Male,63,28,Month-to-month,101.47,2925.62,2,No,T
+C1016,Female,34,22,Month-to-month,56.07,1264.99,1,Yes,T
+C1017,Male,43,16,Two year,81.13,1362.84,0,Yes,F
+C1018,Male,37,14,Month-to-month,93.12,1337.46,3,Yes,T
+C1019,Female,50,44,Two year,64.25,2772.56,2,No,T
+C1020,Female,50,19,Two year,117.77,2214.41,0,No,F
+C1021,Male,24,0,Month-to-month,69.11,2713.91,2,Yes,T
+C1022,Male,49,12,Two year,,681.7,2,No,T
+C1023,Female,31,13,Two year,42.87,531.82,0,No,F
+C1024,Female,53,14,Two year,79.71,33227.56,1,No,T
+C1025,Male,,25,Month-to-month,21.04,533.89,2,Yes,T
+C1026,Female,30,54,One year,47.7,33227.56,1,No,T
+C1027,Male,35,72,Month-to-month,54.17,4008.69,1,No,T
+C1028,Male,37,20,Two year,,1109.79,0,No,F
+C1029,Female,52,15,Month-to-month,50.19,757.01,2,Yes,T
+C1030,Female,57,19,Two year,49.38,901.87,0,No,F
+C1031,Male,38,4,Month-to-month,,210.41,2,No,T
+C1032,Female,38,26,Month-to-month,45.67,1213.73,2,No,T
+C1033,Female,28,12,Two year,75.26,923.24,0,Yes,F
+C1034,Female,19,52,Month-to-month,56.91,3023.25,4,No,T
+C1035,Female,52,23,One year,,1225.2,1,No,T
+C1036,Male,52,32,Month-to-month,80.71,2610.19,1,No,T
+C1037,Male,99,3,Month-to-month,66.5,209.37,1,No,T
+C1038,Female,18,27,Two year,80.84,2222.87,0,No,F
+C1039,Female,30,64,Month-to-month,39.92,2456.85,1,Yes,T
+C1040,Female,20,15,Two year,71.55,1085.0,0,No,F
+C1041,Female,23,59,Month-to-month,38.32,2258.76,2,No,T
+C1042,Male,34,23,One year,43.6,992.05,0,Yes,F
+C1043,Female,55,47,Month-to-month,99.95,4860.62,1,No,T
+C1044,Female,,45,Month-to-month,110.22,4746.11,1,No,T
+C1045,Male,47,0,Month-to-month,28.01,1284.52,1,No,T
+C1046,Female,38,0,Two year,91.48,4506.41,2,No,T
+C1047,Female,31,5,Month-to-month,66.08,317.09,3,Yes,T
+C1048,Female,40,46,Month-to-month,81.18,3664.12,0,No,F
+C1049,Male,46,14,Month-to-month,60.96,836.38,4,No,T
+C1050,Male,41,17,One year,73.18,1237.76,0,No,F
+C1051,Male,49,39,One year,85.36,3359.45,0,No,F
+C1052,Female,58,56,Month-to-month,77.29,4386.79,0,Yes,F
+C1053,Female,27,21,One year,54.17,1089.59,1,No,T
+C1054,Female,62,56,Month-to-month,76.1,4131.56,0,No,F
+C1055,Female,24,46,Month-to-month,54.3,2592.74,0,Yes,F
+C1056,Male,50,46,One year,,3218.86,0,No,F
+C1057,Female,31,19,One year,57.02,1054.49,2,No,T
+C1058,Male,48,10,One year,71.2,680.52,1,No,T
+C1059,Female,55,44,One year,69.54,3044.19,0,No,F
+C1060,Male,34,20,Month-to-month,67.07,1307.85,0,No,F
+C1061,Female,34,10,Month-to-month,82.08,842.19,1,Yes,T
+C1062,Female,31,72,One year,69.34,5010.39,0,No,F
+C1063,Male,41,31,Month-to-month,101.32,3184.83,2,Yes,T
+C1064,Female,20,54,Month-to-month,90.71,4683.54,3,No,T
+C1065,Female,34,54,Two year,63.84,3419.2,1,No,T
+C1066,Male,57,42,Month-to-month,70.78,2884.31,0,Yes,F
+C1067,Female,21,7,One year,88.21,587.36,2,No,T
+C1068,Male,34,23,Two year,39.17,875.39,1,No,T
+C1069,Female,18,71,Month-to-month,74.57,5262.86,3,Yes,T
+C1070,Female,47,34,One year,25.48,845.08,1,No,T
+C1071,Female,28,10,Month-to-month,61.84,591.24,1,No,T
+C1072,Male,59,72,Month-to-month,115.91,8306.89,0,No,F
+C1073,Female,28,35,Month-to-month,76.75,2685.79,4,Yes,T
+C1074,Female,39,7,Month-to-month,,193.84,1,Yes,T
+C1075,Female,47,63,Two year,55.8,3499.97,0,No,F
+C1076,Male,38,13,Two year,37.55,486.37,0,No,F
+C1077,Female,50,12,One year,49.81,573.8,0,Yes,F
+C1078,Female,38,29,Month-to-month,82.7,2301.65,3,Yes,T
+C1079,Male,51,33,Two year,37.35,1269.03,0,No,F
+C1080,Female,51,72,Month-to-month,88.26,6287.67,1,Yes,T
+C1081,Male,43,57,Month-to-month,52.25,3008.22,1,No,T
+C1082,Male,99,13,Month-to-month,75.41,1011.34,0,No,F
+C1083,Male,24,-1,Month-to-month,71.0,2382.47,2,Yes,T
+C1084,Male,,69,Month-to-month,,6065.19,2,No,T
+C1085,Male,45,10,Month-to-month,83.46,859.58,2,Yes,T
+C1086,Female,28,17,Month-to-month,33.76,553.01,0,No,F
+C1087,Male,64,14,Two year,77.98,1047.4,1,No,T
+C1088,Female,45,36,Two year,51.93,1898.62,0,No,F
+C1089,Female,33,52,One year,77.24,3984.02,0,No,F
+C1090,Female,59,20,Month-to-month,88.37,1682.18,0,No,F
+C1091,Female,44,24,Two year,77.45,1831.19,0,Yes,F
+C1092,Male,59,25,Month-to-month,49.0,1171.89,1,Yes,T
+C1093,Female,,54,Month-to-month,79.9,4370.8,2,Yes,T
+C1094,Male,50,16,Month-to-month,,1722.17,0,Yes,F
+C1095,Female,55,5,One year,42.86,205.52,0,No,F
+C1096,Female,44,29,Month-to-month,82.79,2284.37,3,Yes,T
+C1097,Male,37,68,One year,59.94,4194.82,0,No,F
+C1098,Female,57,72,Month-to-month,112.34,7898.31,4,Yes,T
+C1099,Female,43,38,Month-to-month,52.4,1953.5,1,No,T
+C1100,Female,31,18,Month-to-month,80.45,1506.35,1,Yes,T
+C1101,Male,42,38,Month-to-month,81.92,3028.83,0,No,F
+C1102,Male,24,16,Month-to-month,68.9,1132.34,0,No,F
+C1103,Female,54,51,One year,96.51,4713.4,0,No,F
+C1104,Female,49,12,Month-to-month,46.92,568.77,1,Yes,T
+C1105,Male,31,34,Month-to-month,80.32,2607.72,1,No,T
+C1106,Female,39,71,Two year,48.37,3483.82,1,No,T
+C1107,Female,43,49,Month-to-month,67.56,3369.37,1,No,T
+C1108,Female,47,36,Month-to-month,65.43,2397.52,1,Yes,T
+C1109,Male,34,6,One year,47.75,287.76,0,Yes,F
+C1110,Female,59,16,One year,65.76,1029.68,0,No,F
+C1111,Female,22,64,Two year,104.85,6884.2,1,No,T
+C1112,Female,49,26,Month-to-month,66.22,1748.9,1,Yes,T
+C1113,Male,23,42,Two year,36.98,1547.3,1,No,T
+C1114,Female,55,22,One year,,1011.73,0,No,F
+C1115,Male,30,42,Month-to-month,47.53,1965.11,1,No,T
+C1116,Female,46,31,One year,,2122.79,0,No,F
+C1117,Female,,60,Two year,68.39,4083.58,0,No,F
+C1118,Female,41,50,Two year,94.49,4584.21,0,No,F
+C1119,Female,,60,One year,46.89,2721.39,1,No,T
+C1120,Male,28,19,Month-to-month,29.9,589.75,1,Yes,T
+C1121,Female,46,17,Month-to-month,81.64,1363.47,3,Yes,T
+C1122,Male,35,11,Month-to-month,72.98,820.61,0,Yes,F
+C1123,Female,36,72,One year,47.58,3479.87,1,No,T
+C1124,Male,37,20,Two year,83.7,1628.75,1,Yes,T
+C1125,Female,24,13,Month-to-month,65.39,829.76,1,Yes,T
+C1126,Male,,41,Month-to-month,49.38,2017.63,0,No,F
+C1127,Male,51,3,Month-to-month,76.25,219.02,0,Yes,F
+C1128,Male,33,20,One year,111.93,2201.07,1,No,T
+C1129,Male,37,26,Month-to-month,59.82,1492.89,3,No,T
+C1130,Male,37,7,Month-to-month,83.37,598.07,0,Yes,F
+C1131,Female,55,29,One year,63.87,1834.39,0,No,F
+C1132,Female,62,0,Two year,59.02,895.58,0,No,F
+C1133,Male,22,59,Two year,100.08,5997.03,1,No,T
+C1134,Female,80,54,Month-to-month,32.59,1758.06,3,Yes,T
+C1135,Female,35,51,Two year,55.02,2851.98,1,Yes,T
+C1136,Female,99,24,One year,52.43,1263.1,0,No,F
+C1137,Male,22,28,Two year,69.81,1946.93,2,No,T
+C1138,Female,43,37,Month-to-month,,3018.54,3,Yes,T
+C1139,Male,33,29,Two year,82.21,2324.44,3,No,T
+C1140,Male,25,9,Month-to-month,41.84,376.22,2,Yes,T
+C1141,Male,61,18,Month-to-month,81.13,1531.39,2,Yes,T
+C1142,Female,31,27,Month-to-month,55.49,1511.82,1,No,T
+C1143,Male,66,26,Month-to-month,33.32,884.04,2,No,T
+C1144,Male,37,19,One year,,1624.29,0,No,F
+C1145,Male,41,72,Month-to-month,50.32,3449.63,2,No,T
+C1146,Male,18,41,Month-to-month,62.61,2444.19,1,No,T
+C1147,Female,47,36,One year,58.47,2008.43,1,No,T
+C1148,Female,39,12,Month-to-month,20.0,228.35,0,No,F
+C1149,Male,29,5,Month-to-month,41.99,204.01,2,No,T
+C1150,Female,33,22,Month-to-month,90.67,1920.51,2,No,T
+C1151,Female,38,43,One year,25.23,1093.53,1,No,T
+C1152,Male,63,10,One year,74.05,767.2,1,Yes,T
+C1153,Female,99,41,Month-to-month,39.92,1635.5,1,No,T
+C1154,Female,76,32,Month-to-month,102.7,3254.92,2,Yes,T
+C1155,Male,38,13,Two year,27.46,342.75,0,No,F
+C1156,Male,45,30,Two year,60.24,1856.72,0,No,F
+C1157,Female,40,34,One year,67.57,2321.29,1,Yes,T
+C1158,Male,49,48,One year,22.16,1026.84,0,No,F
+C1159,Male,46,52,Month-to-month,64.08,3244.99,2,No,T
+C1160,Female,43,45,One year,,2195.5,1,No,T
+C1161,Female,36,15,Two year,57.51,826.43,1,No,T
+C1162,Female,32,36,Month-to-month,34.4,1285.01,0,No,F
+C1163,Female,51,31,Month-to-month,,2635.25,1,Yes,T
+C1164,Female,45,58,Two year,77.94,4703.14,0,No,F
+C1165,Female,51,33,One year,96.47,3051.98,0,Yes,F
+C1166,Female,52,15,Month-to-month,70.41,1099.88,3,Yes,T
+C1167,Female,48,0,Month-to-month,71.92,1862.9,3,Yes,T
+C1168,Female,35,16,Month-to-month,61.93,979.82,1,Yes,T
+C1169,Male,60,36,Two year,55.99,2059.83,3,Yes,T
+C1170,Male,34,61,One year,86.99,5192.86,2,No,T
+C1171,Female,18,9,Month-to-month,58.33,540.52,1,Yes,T
+C1172,Male,18,19,One year,71.55,1378.65,0,No,F
+C1173,Female,24,5,Month-to-month,68.45,328.57,2,Yes,T
+C1174,Male,58,11,One year,44.4,477.14,1,Yes,T
+C1175,Male,18,21,Month-to-month,20.0,418.47,1,No,T
+C1176,Female,41,33,Month-to-month,58.8,2026.85,3,No,T
+C1177,Male,51,44,Two year,42.42,1802.14,1,No,T
+C1178,Female,43,23,Two year,85.65,2052.06,1,Yes,T
+C1179,Female,22,55,Two year,94.25,4938.21,0,No,F
+C1180,Female,41,24,Month-to-month,60.35,1445.59,2,No,T
+C1181,Male,18,53,Month-to-month,101.4,5292.7,1,No,T
+C1182,Female,28,63,Month-to-month,59.83,3852.8,3,Yes,T
+C1183,Male,27,19,Month-to-month,59.9,1087.31,3,Yes,T
+C1184,Female,45,47,Two year,84.73,4113.22,0,No,F
+C1185,Female,64,42,Month-to-month,69.09,2971.5,1,No,T
+C1186,Female,,37,Month-to-month,96.53,3670.09,0,No,F
+C1187,Female,55,65,One year,46.48,2877.65,1,No,T
+C1188,Female,31,53,Month-to-month,20.84,1115.61,0,No,F
+C1189,Female,,53,One year,58.93,3155.92,0,No,F
+C1190,Female,,54,Month-to-month,116.87,6280.14,1,Yes,T
+C1191,Female,26,43,Month-to-month,52.4,2224.56,0,No,F
+C1192,Male,49,37,Month-to-month,64.46,2372.63,2,No,T
+C1193,Male,52,27,One year,36.95,975.7,0,No,F
+C1194,Male,,18,Month-to-month,,1442.84,0,Yes,F
+C1195,Female,200,51,One year,30.43,1477.36,0,No,F
+C1196,Female,51,17,Month-to-month,68.37,1193.61,2,Yes,T
+C1197,Male,41,13,One year,74.89,962.96,0,No,F
+C1198,Female,52,12,Two year,66.71,785.26,0,Yes,F
+C1199,Male,40,16,Month-to-month,65.81,1057.89,1,Yes,T
+C1200,Female,,21,Month-to-month,,2355.19,4,Yes,T
+C1201,Female,29,8,Month-to-month,87.18,677.87,2,No,T
+C1202,Male,48,12,Two year,110.42,1358.06,0,No,F
+C1203,Female,,72,Two year,81.2,6034.65,2,No,T
+C1204,Male,22,36,One year,21.05,758.02,0,No,F
+C1205,Female,18,36,Month-to-month,84.32,3139.65,1,Yes,T
+C1206,Male,41,27,Month-to-month,70.46,1951.71,2,Yes,T
+C1207,Female,39,5,Month-to-month,59.79,301.92,2,Yes,T
+C1208,Female,34,-1,Month-to-month,25.26,455.97,0,No,F
+C1209,Female,46,21,Month-to-month,40.92,869.53,2,No,T
+C1210,Male,45,21,Month-to-month,20.0,408.87,4,Yes,T
+C1211,Male,25,42,Month-to-month,64.21,2613.69,2,No,T
+C1212,Male,51,21,Month-to-month,84.49,1814.16,1,Yes,T
+C1213,Female,42,29,Month-to-month,48.7,1445.96,2,No,T
+C1214,Female,45,31,Two year,88.92,2806.94,0,No,F
+C1215,Female,42,32,Month-to-month,61.03,1928.17,2,Yes,T
+C1216,Female,26,52,One year,55.6,2762.73,0,No,F
+C1217,Female,44,50,Month-to-month,78.82,4059.73,2,Yes,T
+C1218,Female,39,37,Month-to-month,81.76,2924.77,2,No,T
+C1219,Female,50,10,Month-to-month,97.67,934.71,2,Yes,T
+C1220,Female,46,49,One year,48.91,2385.54,0,No,F
+C1221,Male,47,17,Two year,,1451.23,0,No,F
+C1222,Male,60,44,One year,89.88,3839.64,0,No,F
+C1223,Female,59,19,Month-to-month,73.81,1338.56,2,Yes,T
+C1224,Male,33,58,Month-to-month,30.5,1748.8,1,No,T
+C1225,Male,43,72,Two year,44.23,3278.08,0,No,F
+C1226,Female,18,25,Two year,33.43,825.2,1,No,T
+C1227,Male,33,30,One year,49.75,1542.74,0,No,F
+C1228,Female,47,50,One year,73.97,3570.34,0,No,F
+C1229,Female,29,-1,Month-to-month,61.84,2351.7,3,Yes,T
+C1230,Male,38,16,Month-to-month,76.25,1264.63,1,Yes,T
+C1231,Female,40,36,Month-to-month,50.37,1788.9,2,Yes,T
+C1232,Male,40,24,Month-to-month,113.58,2833.62,3,Yes,T
+C1233,Male,60,19,Month-to-month,21.9,415.72,0,Yes,F
+C1234,Male,99,39,Two year,100.73,3881.65,0,Yes,F
+C1235,Male,18,72,One year,86.54,6102.84,4,No,T
+C1236,Female,19,14,One year,64.28,907.89,0,No,F
+C1237,Female,62,17,Month-to-month,67.69,1113.51,1,Yes,T
+C1238,Male,44,72,One year,56.81,4259.75,0,No,F
+C1239,Male,28,46,One year,37.83,1718.73,2,Yes,T
+C1240,Female,45,61,Two year,88.72,5564.93,0,No,F
+C1241,Female,39,21,Month-to-month,38.38,792.18,2,Yes,T
+C1242,Male,,18,Two year,34.1,591.03,1,No,T
+C1243,Female,39,16,Month-to-month,47.17,764.4,3,Yes,T
+C1244,Male,32,40,Month-to-month,81.51,3287.1,1,Yes,T
+C1245,Female,18,19,Month-to-month,57.4,1097.64,3,Yes,T
+C1246,Female,60,48,Month-to-month,98.63,4501.27,2,Yes,T
+C1247,Male,40,9,Month-to-month,86.87,819.61,1,Yes,T
+C1248,Female,44,17,One year,120.97,2051.43,2,No,T
+C1249,Female,24,31,Two year,94.91,3052.22,1,No,T
+C1250,Male,40,11,One year,90.0,990.51,0,No,F
+C1251,Male,33,21,Month-to-month,60.79,1282.43,3,No,T
+C1252,Male,27,12,Two year,,1133.81,0,No,F
+C1253,Female,64,28,Month-to-month,72.63,1971.18,1,Yes,T
+C1254,Male,33,22,Month-to-month,66.07,1516.92,1,No,T
+C1255,Female,54,44,One year,59.97,2531.75,1,No,T
+C1256,Female,53,-1,Two year,49.59,995.04,1,No,T
+C1257,Female,49,29,Month-to-month,70.36,2027.67,0,Yes,F
+C1258,Female,18,29,Month-to-month,77.83,2330.94,2,No,T
+C1259,Male,22,12,Two year,98.2,1123.38,1,No,T
+C1260,Male,58,26,Month-to-month,105.06,2627.66,2,Yes,T
+C1261,Female,41,33,Month-to-month,99.79,3405.1,2,Yes,T
+C1262,Female,40,0,Month-to-month,90.02,644.23,1,Yes,T
+C1263,Male,38,-1,Month-to-month,99.18,2051.35,3,Yes,T
+C1264,Female,57,59,Two year,120.08,7030.08,1,No,T
+C1265,Female,37,28,Month-to-month,65.22,1744.37,1,No,T
+C1266,Male,22,28,Month-to-month,80.79,2366.61,2,No,T
+C1267,Male,20,-1,Month-to-month,61.27,4295.25,1,Yes,T
+C1268,Male,29,27,Month-to-month,79.99,2071.25,1,No,T
+C1269,Male,99,21,Month-to-month,80.4,1696.55,0,No,F
+C1270,Male,64,3,One year,57.68,174.57,0,No,F
+C1271,Male,28,59,Month-to-month,46.61,2823.53,3,No,T
+C1272,Male,33,29,One year,42.49,1198.38,0,No,F
+C1273,Male,43,-1,Two year,39.5,1115.55,0,No,F
+C1274,Male,57,39,Month-to-month,55.34,2135.43,0,No,F
+C1275,Male,32,12,Month-to-month,58.83,684.52,1,No,T
+C1276,Female,37,39,Month-to-month,54.26,2141.19,1,No,T
+C1277,Male,46,20,One year,74.59,1457.52,1,No,T
+C1278,Male,99,52,Month-to-month,82.63,33227.56,2,No,T
+C1279,Male,32,41,One year,79.06,3326.78,0,Yes,F
+C1280,Male,37,65,Month-to-month,54.72,3590.82,3,No,T
+C1281,Female,32,0,Month-to-month,66.56,555.27,2,Yes,T
+C1282,Male,28,47,Month-to-month,34.8,1700.21,3,No,T
+C1283,Male,36,24,Two year,35.37,874.6,0,No,F
+C1284,Female,34,53,One year,93.17,4849.17,0,No,F
+C1285,Female,37,36,Month-to-month,49.27,1806.43,4,Yes,T
+C1286,Male,29,35,Two year,20.0,665.47,1,No,T
+C1287,Female,51,17,Month-to-month,59.66,1034.43,1,Yes,T
+C1288,Female,64,20,Month-to-month,60.81,1165.33,2,Yes,T
+C1289,Male,40,37,One year,50.75,1969.44,2,No,T
+C1290,Female,,-1,One year,70.31,1505.24,0,No,F
+C1291,Female,28,22,One year,100.87,2328.3,1,No,T
+C1292,Male,34,51,Month-to-month,71.78,3782.19,1,No,T
+C1293,Female,52,-1,Month-to-month,61.81,2271.63,2,No,T
+C1294,Male,20,31,Month-to-month,69.24,2248.1,0,No,F
+C1295,Female,35,0,Two year,92.64,4103.13,0,No,F
+C1296,Male,200,14,Two year,68.58,969.06,1,No,T
+C1297,Female,63,26,One year,90.76,2474.35,2,Yes,T
+C1298,Female,18,36,Month-to-month,80.47,3035.2,3,No,T
+C1299,Male,34,13,Month-to-month,24.32,301.09,2,Yes,T
+C1300,Female,38,5,Month-to-month,86.69,412.92,1,Yes,T
+C1301,Female,34,35,Month-to-month,34.92,1241.1,1,No,T
+C1302,Female,34,24,Month-to-month,71.23,1762.03,0,Yes,F
+C1303,Male,58,53,Month-to-month,34.35,1877.57,1,No,T
+C1304,Male,39,11,One year,64.7,726.77,0,No,F
+C1305,Female,43,21,One year,81.14,1722.09,0,No,F
+C1306,Male,41,23,Month-to-month,73.73,1684.38,0,Yes,F
+C1307,Male,43,32,One year,66.45,2085.73,0,No,F
+C1308,Male,46,57,Two year,81.78,4558.02,0,No,F
+C1309,Female,49,59,Month-to-month,50.51,2921.16,1,No,T
+C1310,Female,25,29,Two year,43.6,1265.47,1,No,T
+C1311,Female,56,15,Month-to-month,20.0,291.66,1,Yes,T
+C1312,Male,33,65,Month-to-month,121.16,8116.77,0,No,F
+C1313,Male,35,12,Two year,72.36,857.0,0,Yes,F
+C1314,Female,42,1,Month-to-month,57.16,59.94,5,Yes,T
+C1315,Male,41,54,Two year,95.91,5129.53,0,No,F
+C1316,Female,99,68,Month-to-month,20.0,1292.31,1,No,T
+C1317,Male,54,13,One year,84.34,1099.56,1,Yes,T
+C1318,Female,31,12,Two year,,1037.84,0,No,F
+C1319,Female,36,28,Month-to-month,102.54,2923.94,4,Yes,T
+C1320,Female,61,16,Two year,84.85,1393.01,0,No,F
+C1321,Male,38,26,Two year,54.49,1444.65,0,No,F
+C1322,Male,37,26,Month-to-month,95.36,2542.49,0,Yes,F
+C1323,Male,25,6,Month-to-month,77.78,483.24,2,Yes,T
+C1324,Female,42,12,Two year,48.71,570.88,0,No,F
+C1325,Female,35,44,One year,20.0,845.99,2,Yes,T
+C1326,Male,63,10,Month-to-month,66.65,660.6,2,Yes,T
+C1327,Male,36,10,Month-to-month,92.05,942.49,5,Yes,T
+C1328,Female,34,15,Two year,74.83,1091.97,2,No,T
+C1329,Female,50,36,Month-to-month,49.38,1781.14,1,No,T
+C1330,Male,55,20,One year,51.14,1068.56,0,No,F
+C1331,Female,47,30,One year,60.89,1823.33,1,No,T
+C1332,Female,60,46,Month-to-month,76.19,3522.53,0,No,F
+C1333,Male,39,34,One year,122.64,4199.02,0,No,F
+C1334,Female,19,57,Month-to-month,65.37,3748.99,2,No,T
+C1335,Male,,17,Month-to-month,58.59,998.06,2,Yes,T
+C1336,Male,35,12,Month-to-month,55.35,692.65,3,Yes,T
+C1337,Female,37,8,Month-to-month,67.05,531.57,1,No,T
+C1338,Female,40,12,Two year,86.91,1068.75,0,No,F
+C1339,Male,25,39,One year,51.13,2016.84,0,Yes,F
+C1340,Male,60,34,Month-to-month,20.0,648.91,2,No,T
+C1341,Female,52,50,Month-to-month,39.13,1999.03,2,No,T
+C1342,Female,45,35,One year,140.0,5128.99,0,No,F
+C1343,Female,28,38,Month-to-month,58.97,2131.96,3,Yes,T
+C1344,Female,18,39,Month-to-month,78.38,3001.03,3,Yes,T
+C1345,Female,45,23,Month-to-month,,2251.55,0,Yes,F
+C1346,Male,45,29,Month-to-month,86.49,2445.39,4,Yes,T
+C1347,Female,40,12,One year,129.59,1555.73,0,No,F
+C1348,Male,45,23,One year,67.5,1551.71,1,Yes,T
+C1349,Female,40,51,Month-to-month,64.37,3171.8,0,No,F
+C1350,Male,31,21,Month-to-month,89.58,1834.29,1,No,T
+C1351,Male,48,58,One year,47.49,2646.94,0,No,F
+C1352,Female,39,45,One year,48.7,2160.24,0,Yes,F
+C1353,Male,56,37,One year,70.25,2615.36,1,No,T
+C1354,Female,45,13,One year,42.88,575.68,1,No,T
+C1355,Female,34,23,Month-to-month,77.92,1796.56,3,No,T
+C1356,Male,28,14,Two year,57.39,801.29,2,Yes,T
+C1357,Female,18,29,Two year,45.62,1343.08,1,No,T
+C1358,Female,,42,Two year,48.15,1949.19,0,No,F
+C1359,Male,26,13,Month-to-month,75.76,948.28,0,No,F
+C1360,Female,50,11,Month-to-month,77.97,887.42,3,No,T
+C1361,Female,37,20,One year,31.53,624.14,1,No,T
+C1362,Male,45,19,Month-to-month,73.87,1378.55,2,No,T
+C1363,Male,41,23,Two year,44.73,1069.07,0,No,F
+C1364,Female,32,36,Month-to-month,72.54,2584.33,2,Yes,T
+C1365,Male,61,72,Two year,20.0,1386.18,0,No,F
+C1366,Male,40,33,Month-to-month,110.47,3728.65,3,No,T
+C1367,Male,52,38,Month-to-month,46.73,1713.24,0,No,F
+C1368,Female,43,12,Two year,,838.33,0,No,F
+C1369,Male,49,8,One year,57.88,456.77,0,No,F
+C1370,Female,27,25,Month-to-month,52.17,1335.77,2,Yes,T
+C1371,Female,37,42,Two year,61.97,2718.34,0,No,F
+C1372,Female,18,9,One year,69.16,642.5,0,No,F
+C1373,Female,56,33,Month-to-month,69.35,2225.62,0,No,F
+C1374,Male,33,44,Two year,89.81,3782.92,0,No,F
+C1375,Female,48,14,Month-to-month,76.01,1052.46,2,Yes,T
+C1376,Female,48,47,One year,59.9,2916.29,1,No,T
+C1377,Female,44,12,Two year,27.94,333.55,0,No,F
+C1378,Female,61,31,One year,81.45,2424.69,0,No,F
+C1379,Male,18,22,Two year,76.13,1671.76,0,No,F
+C1380,Male,40,12,Two year,77.12,911.41,0,No,F
+C1381,Female,42,46,One year,76.5,3546.77,0,No,F
+C1382,Female,52,18,Month-to-month,78.79,1467.47,4,No,T
+C1383,Female,37,45,One year,42.79,1905.5,0,No,F
+C1384,Female,99,63,Month-to-month,59.54,3631.25,3,Yes,T
+C1385,Male,42,30,Month-to-month,105.9,3211.52,1,Yes,T
+C1386,Female,49,29,One year,31.98,963.44,2,No,T
+C1387,Female,27,27,Month-to-month,46.07,1212.7,1,Yes,T
+C1388,Female,,57,Month-to-month,45.72,2632.28,2,Yes,T
+C1389,Male,38,34,One year,61.93,2137.12,0,No,F
+C1390,Male,51,72,Two year,77.39,5478.15,3,No,T
+C1391,Female,45,13,One year,,833.58,1,No,T
+C1392,Female,29,43,One year,39.85,1636.27,0,No,F
+C1393,Female,43,6,Month-to-month,58.85,344.35,0,Yes,F
+C1394,Male,55,10,One year,98.75,986.56,0,No,F
+C1395,Female,32,46,Two year,49.75,2325.54,0,No,F
+C1396,Male,50,47,Month-to-month,57.61,2747.06,1,Yes,T
+C1397,Male,68,24,Month-to-month,78.66,1967.97,1,Yes,T
+C1398,Female,57,17,Month-to-month,51.08,901.86,1,Yes,T
+C1399,Male,63,72,Month-to-month,40.35,2847.77,3,No,T
+C1400,Male,54,14,Two year,63.41,898.05,1,Yes,T
+C1401,Female,28,39,One year,62.58,2418.17,1,Yes,T
+C1402,Female,35,24,Two year,40.36,1005.42,2,No,T
+C1403,Male,66,17,Month-to-month,74.65,1270.0,1,Yes,T
+C1404,Male,37,44,Month-to-month,140.0,6373.51,2,Yes,T
+C1405,Female,31,67,Month-to-month,47.36,3302.71,1,No,T
+C1406,Female,28,31,Month-to-month,96.85,3019.4,0,No,F
+C1407,Female,60,11,Month-to-month,55.95,593.94,3,No,T
+C1408,Female,46,-1,Month-to-month,76.31,2971.19,1,No,T
+C1409,Female,,6,Month-to-month,38.16,217.62,4,Yes,T
+C1410,Female,56,72,Month-to-month,65.88,4924.13,5,No,T
+C1411,Female,33,35,Month-to-month,67.56,2330.72,1,No,T
+C1412,Male,38,46,Month-to-month,68.89,3205.24,0,No,F
+C1413,Male,49,7,Month-to-month,71.81,498.24,3,Yes,T
+C1414,Female,31,55,Two year,83.54,4468.13,0,No,F
+C1415,Female,24,10,One year,63.54,632.0,2,No,T
+C1416,Male,32,35,Month-to-month,81.73,2722.81,4,Yes,T
+C1417,Female,21,23,One year,65.06,1442.29,0,No,F
+C1418,Male,24,22,Month-to-month,63.9,1394.31,2,Yes,T
+C1419,Female,56,10,Month-to-month,46.67,481.64,1,Yes,T
+C1420,Female,60,9,Month-to-month,70.52,653.84,2,Yes,T
+C1421,Female,64,40,Month-to-month,92.99,3577.35,1,No,T
+C1422,Female,,12,Two year,63.72,751.2,0,No,F
+C1423,Male,,19,One year,30.26,580.17,0,No,F
+C1424,Female,18,10,Month-to-month,68.0,676.39,0,No,F
+C1425,Male,47,16,Month-to-month,81.21,1323.14,2,Yes,T
+C1426,Male,24,72,One year,62.19,4671.62,1,No,T
+C1427,Female,53,11,One year,40.32,451.0,1,No,T
+C1428,Female,62,30,One year,54.46,1660.04,0,No,F
+C1429,Male,45,31,Month-to-month,111.22,3287.12,1,Yes,T
+C1430,Male,18,31,Month-to-month,70.82,2190.35,0,No,F
+C1431,Male,31,37,Month-to-month,55.37,2039.67,1,No,T
+C1432,Male,63,22,Month-to-month,81.0,1826.14,1,No,T
+C1433,Female,44,17,Month-to-month,85.07,1376.81,3,Yes,T
+C1434,Female,27,44,Month-to-month,91.78,4185.09,0,Yes,F
+C1435,Male,99,28,One year,79.11,2292.53,0,Yes,F
+C1436,Female,49,15,Month-to-month,46.14,688.09,1,Yes,T
+C1437,Female,34,43,Two year,95.14,3972.26,0,No,F
+C1438,Female,61,24,Month-to-month,63.72,1583.99,3,Yes,T
+C1439,Male,33,17,Month-to-month,57.89,1014.55,1,Yes,T
+C1440,Female,37,56,Month-to-month,56.39,3114.54,5,Yes,T
+C1441,Male,51,44,One year,66.97,3088.58,0,No,F
+C1442,Female,34,50,Month-to-month,75.68,3720.58,3,Yes,T
+C1443,Female,21,20,Month-to-month,84.27,1705.83,1,Yes,T
+C1444,Female,32,34,Two year,20.0,708.74,0,No,F
+C1445,Male,41,32,One year,49.66,1533.69,0,No,F
+C1446,Female,20,39,Month-to-month,48.0,1862.31,4,Yes,T
+C1447,Female,41,12,One year,56.79,671.59,0,No,F
+C1448,Female,49,27,One year,70.68,1832.45,0,No,F
+C1449,Female,18,12,Two year,109.84,1319.95,0,No,F
+C1450,Female,57,38,Month-to-month,60.66,2195.53,1,No,T
+C1451,Female,31,14,One year,30.83,451.7,1,No,T
+C1452,Male,49,24,Month-to-month,61.5,1459.45,1,No,T
+C1453,Male,24,27,Month-to-month,60.29,1551.54,1,Yes,T
+C1454,Female,32,27,Month-to-month,20.0,546.25,1,No,T
+C1455,Female,43,20,One year,40.73,824.88,0,No,F
+C1456,Female,68,47,Month-to-month,73.53,3610.71,2,No,T
+C1457,Female,38,63,One year,82.19,5414.38,0,No,F
+C1458,Male,31,6,One year,60.73,366.95,0,No,F
+C1459,Male,52,12,Two year,52.85,640.68,1,No,T
+C1460,Female,22,45,One year,30.36,1431.68,0,No,F
+C1461,Female,51,25,Two year,79.23,1892.31,1,No,T
+C1462,Female,31,21,Month-to-month,51.17,1113.53,5,Yes,T
+C1463,Male,200,40,Month-to-month,39.84,1629.21,1,No,T
+C1464,Female,27,34,Two year,45.79,1627.73,1,Yes,T
+C1465,Female,,49,Month-to-month,53.84,2677.88,1,No,T
+C1466,Male,47,8,Month-to-month,68.44,557.72,5,Yes,T
+C1467,Male,53,38,Two year,104.18,4000.99,1,No,T
+C1468,Male,24,15,Two year,99.3,1495.48,0,No,F
+C1469,Female,23,39,Month-to-month,20.0,760.78,4,No,T
+C1470,Female,44,61,Month-to-month,81.88,5101.35,5,Yes,T
+C1471,Female,45,46,Month-to-month,60.45,2835.29,2,No,T
+C1472,Male,39,4,Month-to-month,64.59,249.16,2,Yes,T
+C1473,Female,18,46,Month-to-month,89.43,4017.25,2,Yes,T
+C1474,Male,19,61,Month-to-month,51.19,3094.08,2,Yes,T
+C1475,Male,56,19,Month-to-month,90.84,1744.86,1,Yes,T
+C1476,Male,47,18,One year,87.43,1614.95,0,Yes,F
+C1477,Female,51,-1,Two year,67.58,808.23,1,Yes,T
+C1478,Male,41,45,Month-to-month,74.47,3223.64,2,Yes,T
+C1479,Male,37,39,One year,,2756.38,1,Yes,T
+C1480,Male,45,22,One year,37.61,831.46,0,No,F
+C1481,Female,35,28,Two year,86.89,2357.8,0,No,F
+C1482,Male,41,36,One year,55.47,2038.48,0,No,F
+C1483,Female,51,-1,Month-to-month,,4599.34,1,Yes,T
+C1484,Female,21,46,Month-to-month,20.0,928.56,2,Yes,T
+C1485,Male,47,65,Month-to-month,45.92,3088.71,1,No,T
+C1486,Male,48,8,Month-to-month,,617.94,2,No,T
+C1487,Female,36,24,Month-to-month,103.23,2561.52,0,Yes,F
+C1488,Female,35,53,Month-to-month,58.1,3200.54,2,Yes,T
+C1489,Male,43,33,Month-to-month,48.67,1573.11,3,No,T
+C1490,Male,47,15,Two year,54.3,820.25,0,No,F
+C1491,Male,54,12,Month-to-month,92.61,1118.43,0,Yes,F
+C1492,Female,57,33,Month-to-month,,933.96,0,Yes,F
+C1493,Female,39,27,One year,63.15,1780.4,0,No,F
+C1494,Male,50,12,Two year,61.64,717.48,1,No,T
+C1495,Male,99,50,Month-to-month,48.14,2524.12,0,No,F
+C1496,Male,54,16,Month-to-month,53.8,843.44,0,No,F
+C1497,Female,46,19,Two year,112.85,2057.15,0,No,F
+C1498,Female,99,30,One year,35.58,1116.03,0,No,F
+C1499,Female,29,35,One year,114.73,3911.87,0,No,F
+C1500,Male,18,20,Month-to-month,43.53,892.44,0,No,F
+C1501,Male,49,32,Two year,31.29,1003.2,0,No,F
+C1502,Male,57,10,Month-to-month,56.08,571.75,3,No,T
+C1503,Male,41,6,One year,74.47,424.55,0,No,F
+C1504,Male,29,32,Month-to-month,33.51,1030.48,0,No,F
+C1505,Female,51,36,Month-to-month,74.4,2585.15,1,No,T
+C1506,Male,56,23,Two year,135.89,3037.05,0,No,F
+C1507,Female,37,16,Month-to-month,57.96,884.75,1,Yes,T
+C1508,Female,59,26,Month-to-month,58.08,1510.71,3,No,T
+C1509,Male,200,67,Month-to-month,40.98,2817.27,3,Yes,T
+C1510,Female,30,0,Two year,64.1,769.22,0,No,F
+C1511,Male,35,21,Month-to-month,41.81,918.23,1,No,T
+C1512,Male,53,18,Month-to-month,83.18,1519.33,1,No,T
+C1513,Female,35,12,Two year,41.64,517.68,1,No,T
+C1514,Male,59,48,Month-to-month,61.03,2931.24,1,No,T
+C1515,Male,38,47,Month-to-month,62.01,2925.97,3,No,T
+C1516,Female,18,13,Month-to-month,35.45,451.13,2,No,T
+C1517,Female,52,21,Month-to-month,76.46,1683.04,2,Yes,T
+C1518,Female,44,26,Two year,62.03,1591.51,2,Yes,T
+C1519,Male,38,55,Month-to-month,93.47,4945.49,1,Yes,T
+C1520,Male,24,62,One year,72.95,4366.5,1,No,T
+C1521,Male,30,21,Month-to-month,66.99,1432.04,2,Yes,T
+C1522,Female,51,32,Month-to-month,85.16,2710.21,1,No,T
+C1523,Female,28,72,Two year,34.29,2401.05,0,No,F
+C1524,Female,29,20,One year,39.25,748.54,4,No,T
+C1525,Male,52,39,Two year,115.25,4619.34,0,No,F
+C1526,Female,99,21,Two year,79.36,1639.7,0,No,F
+C1527,Female,28,60,Month-to-month,64.23,4010.29,1,No,T
+C1528,Female,32,37,Month-to-month,38.83,1398.84,2,No,T
+C1529,Female,47,0,Month-to-month,36.14,1444.67,1,Yes,T
+C1530,Female,44,50,Two year,41.43,1996.98,0,No,F
+C1531,Female,38,12,Month-to-month,80.66,960.64,3,Yes,T
+C1532,Female,62,25,One year,65.45,1584.87,1,No,T
+C1533,Male,33,65,One year,22.3,1391.42,0,No,F
+C1534,Female,50,31,Two year,20.0,616.45,2,No,T
+C1535,Female,36,22,Month-to-month,101.27,2185.68,2,Yes,T
+C1536,Female,40,30,Month-to-month,46.42,1404.95,0,No,F
+C1537,Male,46,44,One year,55.81,2360.55,1,No,T
+C1538,Male,99,36,Month-to-month,81.99,3092.34,3,Yes,T
+C1539,Male,48,41,Two year,,3774.24,0,No,F
+C1540,Female,63,9,Month-to-month,20.0,184.32,2,Yes,T
+C1541,Male,200,6,Month-to-month,54.34,326.16,1,Yes,T
+C1542,Female,47,72,Two year,89.37,6410.3,0,No,F
+C1543,Female,54,50,Month-to-month,93.02,4722.47,1,Yes,T
+C1544,Male,49,37,Month-to-month,92.83,3577.68,1,Yes,T
+C1545,Male,42,14,Two year,22.2,313.22,1,No,T
+C1546,Male,26,57,Month-to-month,54.75,3074.15,1,No,T
+C1547,Male,49,17,Month-to-month,75.1,1300.67,1,Yes,T
+C1548,Male,,20,Month-to-month,72.34,1474.18,2,Yes,T
+C1549,Female,18,56,Month-to-month,74.35,4212.29,5,Yes,T
+C1550,Female,40,-1,Month-to-month,43.81,763.3,3,Yes,T
+C1551,Female,34,24,One year,,1621.33,1,Yes,T
+C1552,Male,27,18,One year,85.71,1534.04,1,No,T
+C1553,Female,62,60,Month-to-month,84.88,5181.33,3,No,T
+C1554,Female,56,37,Month-to-month,24.67,887.68,1,Yes,T
+C1555,Female,53,26,Month-to-month,84.67,2192.97,0,Yes,F
+C1556,Female,,21,Month-to-month,82.67,1697.85,4,Yes,T
+C1557,Female,64,24,Month-to-month,55.89,1391.56,0,Yes,F
+C1558,Female,65,44,Month-to-month,79.79,3406.05,0,Yes,F
+C1559,Male,48,19,Month-to-month,66.38,1239.53,3,No,T
+C1560,Female,39,27,Month-to-month,80.43,2069.2,1,Yes,T
+C1561,Female,19,15,Two year,27.48,400.66,1,No,T
+C1562,Female,40,1,Month-to-month,84.1,87.56,0,Yes,F
+C1563,Female,28,26,Month-to-month,99.16,2501.48,1,Yes,T
+C1564,Female,29,12,Two year,86.55,1085.35,1,No,T
+C1565,Female,43,72,Two year,56.19,3937.1,0,No,F
+C1566,Female,42,28,Two year,66.34,1801.64,1,No,T
+C1567,Male,52,55,One year,69.56,3697.95,1,No,T
+C1568,Female,34,16,Month-to-month,61.32,994.49,1,No,T
+C1569,Male,28,7,Month-to-month,104.68,706.28,1,Yes,T
+C1570,Female,53,13,One year,47.2,589.18,0,Yes,F
+C1571,Female,46,69,Month-to-month,76.78,5260.73,0,Yes,F
+C1572,Male,40,28,One year,76.01,2066.64,0,No,F
+C1573,Female,99,35,Two year,117.5,4311.77,0,No,F
+C1574,Male,65,15,Month-to-month,69.27,1071.52,1,Yes,T
+C1575,Male,24,55,Month-to-month,61.89,3401.69,0,No,F
+C1576,Female,50,8,One year,76.22,604.84,0,No,F
+C1577,Female,45,40,Month-to-month,25.84,1024.04,4,No,T
+C1578,Male,65,54,Month-to-month,96.42,5276.78,2,Yes,T
+C1579,Female,41,31,One year,46.28,33227.56,0,No,F
+C1580,Female,22,0,Two year,52.09,1628.33,0,No,F
+C1581,Male,33,27,Two year,58.46,1517.63,0,No,F
+C1582,Male,25,72,Two year,49.43,3637.04,0,No,F
+C1583,Female,42,39,One year,48.71,1865.08,0,No,F
+C1584,Male,26,10,Month-to-month,59.23,594.95,4,Yes,T
+C1585,Male,59,31,Month-to-month,34.24,1053.38,1,No,T
+C1586,Female,53,8,One year,71.5,549.21,0,No,F
+C1587,Female,59,46,Month-to-month,48.72,2140.35,0,No,F
+C1588,Female,45,47,One year,76.76,3556.37,0,No,F
+C1589,Female,31,54,One year,66.33,3549.09,0,No,F
+C1590,Male,200,29,Month-to-month,80.8,2287.8,3,Yes,T
+C1591,Male,40,49,Month-to-month,81.41,4023.57,2,No,T
+C1592,Female,39,12,Month-to-month,81.51,1019.7,2,Yes,T
+C1593,Male,50,34,Month-to-month,71.74,2522.45,4,Yes,T
+C1594,Female,27,12,One year,74.73,898.3,0,No,F
+C1595,Female,26,15,One year,20.0,289.15,0,No,F
+C1596,Female,46,54,Month-to-month,79.34,4258.43,1,Yes,T
+C1597,Female,41,55,Two year,80.65,4239.91,2,Yes,T
+C1598,Female,27,42,One year,32.7,1392.77,2,No,T
+C1599,Male,31,37,Month-to-month,60.11,2262.3,2,Yes,T
+C1600,Female,99,12,One year,107.9,1294.23,0,No,F
+C1601,Male,40,61,Month-to-month,56.7,3402.82,0,No,F
+C1602,Female,48,7,Month-to-month,85.52,580.53,1,Yes,T
+C1603,Male,47,17,Month-to-month,40.58,709.24,3,Yes,T
+C1604,Female,36,-1,Two year,36.2,1302.03,0,No,F
+C1605,Female,54,34,Month-to-month,39.95,1308.91,2,No,T
+C1606,Male,43,69,Month-to-month,96.48,6447.63,2,No,T
+C1607,Male,31,21,Two year,78.65,1622.26,0,No,F
+C1608,Male,24,21,One year,55.41,1182.9,0,No,F
+C1609,Male,36,29,Two year,31.25,917.63,0,No,F
+C1610,Female,43,4,Month-to-month,72.44,281.01,1,No,T
+C1611,Male,28,4,Month-to-month,90.88,352.92,4,Yes,T
+C1612,Female,30,25,Month-to-month,100.86,2565.31,0,Yes,F
+C1613,Male,37,14,Month-to-month,22.66,312.31,1,No,T
+C1614,Female,63,12,Month-to-month,62.06,723.26,2,No,T
+C1615,Male,22,63,Month-to-month,22.5,1444.7,2,No,T
+C1616,Female,40,25,Month-to-month,56.16,1468.01,0,No,F
+C1617,Female,64,23,Month-to-month,83.17,1907.06,2,No,T
+C1618,Female,40,13,Month-to-month,46.56,600.92,0,No,F
+C1619,Female,43,62,Month-to-month,57.72,3731.32,1,No,T
+C1620,Male,40,21,Month-to-month,79.85,1611.73,1,No,T
+C1621,Male,54,32,Two year,20.0,663.55,0,No,F
+C1622,Female,27,34,One year,48.02,1687.56,1,No,T
+C1623,Female,40,56,Month-to-month,,5033.07,3,No,T
+C1624,Female,55,27,Month-to-month,92.82,2545.96,2,Yes,T
+C1625,Male,49,4,One year,60.46,243.51,0,No,F
+C1626,Male,26,48,One year,53.49,2659.49,1,No,T
+C1627,Female,48,11,One year,111.18,1164.77,2,Yes,T
+C1628,Female,44,12,Two year,40.48,482.4,0,No,F
+C1629,Male,44,41,Month-to-month,61.71,2460.66,2,No,T
+C1630,Male,34,10,One year,20.0,199.55,0,No,F
+C1631,Female,47,16,Month-to-month,62.57,1042.59,3,No,T
+C1632,Female,54,32,Month-to-month,40.39,1269.47,1,Yes,T
+C1633,Male,41,27,Month-to-month,55.11,1445.77,3,Yes,T
+C1634,Male,18,42,Month-to-month,32.19,1288.85,0,Yes,F
+C1635,Male,41,20,Two year,99.13,1975.24,0,No,F
+C1636,Female,46,17,Month-to-month,,1513.92,1,No,T
+C1637,Male,61,53,Two year,53.31,2779.32,0,No,F
+C1638,Female,48,31,One year,90.45,2797.1,0,No,F
+C1639,Male,39,39,One year,36.74,1463.72,0,No,F
+C1640,Male,49,39,One year,95.8,3797.17,0,No,F
+C1641,Female,41,50,Month-to-month,38.35,1866.29,0,No,F
+C1642,Male,45,45,Month-to-month,80.56,3563.35,1,No,T
+C1643,Male,36,38,Month-to-month,88.29,3398.19,3,No,T
+C1644,Male,30,18,Month-to-month,52.5,899.7,2,Yes,T
+C1645,Male,34,47,One year,21.46,994.6,0,No,F
+C1646,Female,32,17,One year,50.21,827.09,0,No,F
+C1647,Male,39,51,Month-to-month,76.96,3865.79,4,No,T
+C1648,Female,24,72,Two year,60.76,4300.31,1,No,T
+C1649,Male,37,43,One year,54.46,2388.47,1,No,T
+C1650,Male,61,38,Month-to-month,86.59,3148.28,2,Yes,T
+C1651,Female,39,31,One year,108.66,3337.86,1,No,T
+C1652,Male,48,53,One year,102.06,5256.87,1,No,T
+C1653,Male,44,17,One year,20.0,326.85,0,Yes,F
+C1654,Female,57,14,Month-to-month,79.73,1118.54,3,Yes,T
+C1655,Female,39,25,Month-to-month,39.03,964.7,0,No,F
+C1656,Male,39,23,One year,94.12,2091.61,0,No,F
+C1657,Female,18,23,Month-to-month,51.02,1206.79,4,Yes,T
+C1658,Male,35,33,Month-to-month,51.3,1741.74,1,No,T
+C1659,Male,32,16,Month-to-month,86.04,1357.02,2,No,T
+C1660,Female,72,17,One year,34.07,601.81,0,No,F
+C1661,Male,30,35,Month-to-month,60.95,2162.43,0,No,F
+C1662,Female,20,56,One year,88.89,4849.58,1,Yes,T
+C1663,Female,200,56,Month-to-month,,5420.54,0,No,F
+C1664,Male,53,-1,Month-to-month,47.51,2409.44,1,No,T
+C1665,Female,,31,One year,53.53,1625.18,1,No,T
+C1666,Male,37,45,Two year,109.66,4740.15,1,No,T
+C1667,Female,99,22,Month-to-month,104.7,2236.07,1,Yes,T
+C1668,Female,47,0,One year,72.97,5109.77,0,No,F
+C1669,Male,28,35,Month-to-month,81.31,33227.56,0,No,F
+C1670,Female,34,32,Month-to-month,74.65,2496.14,3,Yes,T
+C1671,Female,35,34,One year,46.14,1584.98,1,No,T
+C1672,Female,40,52,Two year,83.94,4461.0,0,No,F
+C1673,Male,49,25,Two year,89.74,2177.03,0,No,F
+C1674,Female,37,0,Month-to-month,45.91,2028.65,0,No,F
+C1675,Male,41,19,Month-to-month,37.41,720.66,1,Yes,T
+C1676,Male,47,25,Month-to-month,47.47,1174.59,4,Yes,T
+C1677,Male,,23,Month-to-month,91.71,2021.84,3,Yes,T
+C1678,Male,62,27,Month-to-month,49.46,1291.14,4,Yes,T
+C1679,Female,55,18,Two year,62.82,1169.86,0,No,F
+C1680,Female,43,12,Month-to-month,68.61,824.38,2,Yes,T
+C1681,Male,56,12,Month-to-month,54.54,647.96,1,Yes,T
+C1682,Male,45,15,Month-to-month,45.59,701.85,2,Yes,T
+C1683,Male,99,30,Month-to-month,20.0,621.94,4,Yes,T
+C1684,Male,99,44,Month-to-month,89.22,3886.36,0,No,F
+C1685,Male,20,55,Month-to-month,65.99,3706.06,0,No,F
+C1686,Male,,11,Month-to-month,123.76,1396.2,1,Yes,T
+C1687,Female,54,35,Month-to-month,89.82,3034.38,0,Yes,F
+C1688,Female,53,66,Month-to-month,65.81,4181.8,2,Yes,T
+C1689,Female,57,20,Month-to-month,75.08,1493.48,2,Yes,T
+C1690,Male,42,17,Month-to-month,62.67,1031.34,4,Yes,T
+C1691,Female,47,72,Month-to-month,60.17,4378.1,1,Yes,T
+C1692,Male,35,64,Two year,80.14,5105.02,0,No,F
+C1693,Male,42,10,Month-to-month,64.65,643.63,2,Yes,T
+C1694,Male,34,27,Month-to-month,70.46,1870.03,2,Yes,T
+C1695,Female,26,13,Two year,46.21,591.69,0,No,F
+C1696,Female,30,48,Month-to-month,20.0,33227.56,2,Yes,T
+C1697,Female,60,0,Month-to-month,91.9,793.25,1,Yes,T
+C1698,Male,42,12,Two year,52.23,617.92,0,No,F
+C1699,Male,33,29,Two year,65.13,1903.87,0,No,F
+C1700,Male,53,66,One year,105.59,6902.38,0,No,F
+C1701,Female,,47,Month-to-month,43.69,2001.03,0,No,F
+C1702,Female,48,12,One year,77.56,884.39,0,No,F
+C1703,Male,44,12,Month-to-month,46.41,578.19,0,No,F
+C1704,Female,42,33,Month-to-month,,3084.37,1,No,T
+C1705,Male,49,49,One year,,3183.0,1,No,T
+C1706,Male,24,27,Month-to-month,74.98,2000.03,1,Yes,T
+C1707,Male,49,12,Two year,49.79,618.11,0,No,F
+C1708,Female,39,34,Two year,57.03,1899.3,0,No,F
+C1709,Female,30,20,Two year,20.0,417.51,1,No,T
+C1710,Female,39,56,Month-to-month,44.71,2415.7,1,Yes,T
+C1711,Female,18,21,Month-to-month,52.89,1119.1,3,Yes,T
+C1712,Male,39,24,Month-to-month,120.35,2922.6,3,Yes,T
+C1713,Female,34,43,Month-to-month,80.33,3283.0,0,No,F
+C1714,Male,64,33,Month-to-month,64.48,2109.21,3,Yes,T
+C1715,Male,37,60,Month-to-month,88.07,5064.5,1,No,T
+C1716,Male,30,72,Month-to-month,56.98,33227.56,1,No,T
+C1717,Female,28,29,One year,41.65,1188.55,3,No,T
+C1718,Male,200,12,Two year,,939.84,0,No,F
+C1719,Male,30,37,One year,91.3,3456.24,0,No,F
+C1720,Female,43,33,One year,83.36,2665.17,0,No,F
+C1721,Female,29,59,One year,,4655.78,1,No,T
+C1722,Female,50,60,Month-to-month,54.95,3280.48,1,No,T
+C1723,Female,,17,Month-to-month,53.27,944.01,2,Yes,T
+C1724,Male,18,20,Month-to-month,48.6,1002.1,3,No,T
+C1725,Female,40,51,Month-to-month,103.83,5179.25,2,Yes,T
+C1726,Female,44,51,Month-to-month,59.98,3163.01,1,No,T
+C1727,Male,33,72,Month-to-month,66.95,33227.56,2,No,T
+C1728,Female,45,27,Month-to-month,45.79,1276.59,2,No,T
+C1729,Male,37,53,Month-to-month,121.37,6567.91,1,Yes,T
+C1730,Female,99,40,Month-to-month,35.62,1369.44,1,No,T
+C1731,Male,59,53,Month-to-month,70.6,3560.17,2,No,T
+C1732,Male,43,26,One year,81.25,2087.17,0,No,F
+C1733,Female,,15,Month-to-month,24.53,370.7,3,Yes,T
+C1734,Male,30,4,Month-to-month,74.32,297.88,2,Yes,T
+C1735,Male,48,13,One year,127.43,1663.02,1,Yes,T
+C1736,Male,56,41,Month-to-month,39.28,1677.61,2,No,T
+C1737,Female,49,0,Month-to-month,52.48,919.71,1,Yes,T
+C1738,Male,33,27,Month-to-month,34.42,910.34,0,No,F
+C1739,Male,51,38,Month-to-month,41.66,1638.47,2,Yes,T
+C1740,Male,41,12,Two year,88.24,1018.67,1,No,T
+C1741,Female,68,20,Month-to-month,,952.26,1,No,T
+C1742,Male,67,51,Month-to-month,55.62,2805.2,2,No,T
+C1743,Male,38,72,Month-to-month,53.56,3737.59,1,Yes,T
+C1744,Male,32,0,Month-to-month,74.35,1477.92,1,No,T
+C1745,Female,23,14,One year,,703.43,1,No,T
+C1746,Female,58,19,One year,50.31,955.99,0,Yes,F
+C1747,Female,66,45,Month-to-month,,3567.98,2,No,T
+C1748,Male,18,20,One year,72.92,1392.8,1,No,T
+C1749,Male,99,40,Month-to-month,,824.51,1,No,T
+C1750,Male,44,22,Month-to-month,109.89,2298.58,2,Yes,T
+C1751,Female,33,34,One year,114.77,3986.66,2,No,T
+C1752,Female,38,52,Two year,61.37,3034.64,0,No,F
+C1753,Female,29,20,One year,78.69,1619.39,1,No,T
+C1754,Male,44,19,Two year,70.26,1345.31,0,No,F
+C1755,Female,43,53,Month-to-month,102.5,5597.67,0,No,F
+C1756,Male,42,12,Two year,41.04,513.72,0,No,F
+C1757,Male,47,8,Month-to-month,40.94,340.53,0,No,F
+C1758,Female,67,42,Month-to-month,70.79,3069.65,3,No,T
+C1759,Female,18,42,Month-to-month,60.28,2456.65,2,Yes,T
+C1760,Female,45,15,Month-to-month,80.31,1153.78,3,No,T
+C1761,Female,49,51,Two year,34.47,1816.67,1,No,T
+C1762,Male,44,18,One year,91.42,1584.04,0,Yes,F
+C1763,Female,58,17,Month-to-month,60.44,1059.21,0,No,F
+C1764,Female,24,26,One year,77.89,2115.98,0,No,F
+C1765,Female,48,17,Month-to-month,70.87,1173.39,1,No,T
+C1766,Male,44,15,Month-to-month,30.93,460.68,4,Yes,T
+C1767,Male,34,24,Month-to-month,63.9,1534.27,1,Yes,T
+C1768,Female,29,11,One year,64.38,685.72,0,No,F
+C1769,Male,47,26,One year,28.62,723.17,2,No,T
+C1770,Female,20,11,One year,56.89,607.65,0,Yes,F
+C1771,Female,27,35,Two year,47.91,1624.02,0,No,F
+C1772,Female,52,45,Month-to-month,83.6,3928.42,1,No,T
+C1773,Female,38,41,Month-to-month,77.98,3057.09,1,No,T
+C1774,Male,33,12,Two year,81.08,981.94,0,No,F
+C1775,Female,47,40,One year,49.49,2067.85,1,Yes,T
+C1776,Male,58,13,Month-to-month,32.31,414.83,1,Yes,T
+C1777,Male,28,16,Month-to-month,59.37,992.22,1,No,T
+C1778,Male,99,4,Month-to-month,67.98,269.56,0,No,F
+C1779,Female,35,6,One year,91.23,557.09,0,No,F
+C1780,Male,36,10,Month-to-month,60.36,584.24,1,Yes,T
+C1781,Male,56,18,Month-to-month,115.59,2109.46,1,Yes,T
+C1782,Male,,14,Month-to-month,72.31,983.78,3,No,T
+C1783,Male,42,39,Two year,66.62,2553.8,2,No,T
+C1784,Female,51,20,Month-to-month,100.66,2006.04,1,Yes,T
+C1785,Female,37,9,Month-to-month,51.38,464.32,1,Yes,T
+C1786,Male,99,15,Two year,33.99,497.88,1,No,T
+C1787,Male,38,24,Two year,52.25,1219.3,1,No,T
+C1788,Female,37,30,Two year,45.71,1348.42,1,No,T
+C1789,Female,38,7,Month-to-month,,140.78,0,No,F
+C1790,Male,20,28,One year,104.85,2933.26,1,Yes,T
+C1791,Female,44,72,Month-to-month,69.72,5232.0,3,Yes,T
+C1792,Male,46,11,One year,106.36,1166.11,1,No,T
+C1793,Male,43,42,Two year,66.05,2895.98,0,No,F
+C1794,Male,50,43,Month-to-month,92.25,4090.37,0,No,F
+C1795,Male,39,11,Month-to-month,65.44,688.11,2,Yes,T
+C1796,Female,44,56,Month-to-month,85.12,4986.31,1,Yes,T
+C1797,Female,39,19,Two year,68.56,1326.18,0,No,F
+C1798,Male,50,50,One year,92.23,4811.39,0,No,F
+C1799,Female,99,11,Month-to-month,79.64,836.02,1,Yes,T
+C1800,Female,43,21,Month-to-month,80.73,1633.95,3,Yes,T
