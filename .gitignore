@@ -3,3 +3,7 @@
 __pycache__/
 *.pyc
 data/processed/
+
+*.py[cod]
+*.bak
+data/

@@ -42,3 +42,32 @@ def validate_and_sanitize_sql(sql: str, profile: DatasetProfile) -> str:
         parsed = parsed.limit(1000)
 
     return parsed.sql(dialect="duckdb")
+
+import re
+import duckdb
+
+_FORBIDDEN_SQL = re.compile(
+    r"\b(INSERT|UPDATE|DELETE|DROP|ALTER|CREATE|ATTACH|DETACH|COPY|EXPORT|IMPORT|"
+    r"PRAGMA|INSTALL|LOAD|TRUNCATE|READ_CSV|READ_CSV_AUTO|READ_PARQUET|READ_JSON|GLOB)\b",
+    flags=re.IGNORECASE,
+)
+
+
+def validate_multitable_sql(sql: str, con: duckdb.DuckDBPyConnection) -> str:
+    """Validate read-only SQL (including JOINs) against registered DuckDB views."""
+    cleaned = sql.strip().rstrip(";").strip()
+    # Strip string literals & SQL comments before scanning keywords
+    scrubbed = re.sub(r"--.*?$|/\*.*?\*/|'(?:''|[^'])*'", " ", cleaned, flags=re.MULTILINE | re.DOTALL)
+
+    if not re.match(r"^\s*(SELECT|WITH)\b", scrubbed, flags=re.IGNORECASE):
+        raise ValueError("Only SELECT/WITH queries are allowed.")
+    if ";" in scrubbed:
+        raise ValueError("Multiple SQL statements are not permitted.")
+
+    bad = _FORBIDDEN_SQL.search(scrubbed)
+    if bad:
+        raise ValueError(f"Disallowed SQL keyword: {bad.group(1)}")
+
+    # Pre-validate table names, column names, and JOIN syntax directly in DuckDB
+    con.execute(f"EXPLAIN {cleaned}")
+    return cleaned

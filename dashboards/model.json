@@ -1,0 +1,137 @@
+{
+  "folder_path": "data\\adventureworks_clean",
+  "relationships": [
+    {
+      "id": "returns.ReturnDate->calendar.Date",
+      "from_table": "returns",
+      "from_column": "ReturnDate",
+      "to_table": "calendar",
+      "to_column": "Date",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "sales.OrderDate->calendar.Date",
+      "from_table": "sales",
+      "from_column": "OrderDate",
+      "to_table": "calendar",
+      "to_column": "Date",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "sales.StockDate->calendar.Date",
+      "from_table": "sales",
+      "from_column": "StockDate",
+      "to_table": "calendar",
+      "to_column": "Date",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 0.896
+    },
+    {
+      "id": "sales.CustomerKey->customers.CustomerKey",
+      "from_table": "sales",
+      "from_column": "CustomerKey",
+      "to_table": "customers",
+      "to_column": "CustomerKey",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "product_subcategories.ProductCategoryKey->product_categories.ProductCategoryKey",
+      "from_table": "product_subcategories",
+      "from_column": "ProductCategoryKey",
+      "to_table": "product_categories",
+      "to_column": "ProductCategoryKey",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "products.ProductSubcategoryKey->product_subcategories.ProductSubcategoryKey",
+      "from_table": "products",
+      "from_column": "ProductSubcategoryKey",
+      "to_table": "product_subcategories",
+      "to_column": "ProductSubcategoryKey",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "returns.ProductKey->products.ProductKey",
+      "from_table": "returns",
+      "from_column": "ProductKey",
+      "to_table": "products",
+      "to_column": "ProductKey",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "sales.ProductKey->products.ProductKey",
+      "from_table": "sales",
+      "from_column": "ProductKey",
+      "to_table": "products",
+      "to_column": "ProductKey",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "returns.TerritoryKey->sales.TerritoryKey",
+      "from_table": "returns",
+      "from_column": "TerritoryKey",
+      "to_table": "sales",
+      "to_column": "TerritoryKey",
+      "cardinality": "many-to-many",
+      "join_type": "LEFT JOIN",
+      "active": false,
+      "match_rate": 1.0
+    },
+    {
+      "id": "returns.ProductKey->sales.ProductKey",
+      "from_table": "returns",
+      "from_column": "ProductKey",
+      "to_table": "sales",
+      "to_column": "ProductKey",
+      "cardinality": "many-to-many",
+      "join_type": "LEFT JOIN",
+      "active": false,
+      "match_rate": 1.0
+    },
+    {
+      "id": "returns.TerritoryKey->territories.SalesTerritoryKey",
+      "from_table": "returns",
+      "from_column": "TerritoryKey",
+      "to_table": "territories",
+      "to_column": "SalesTerritoryKey",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    },
+    {
+      "id": "sales.TerritoryKey->territories.SalesTerritoryKey",
+      "from_table": "sales",
+      "from_column": "TerritoryKey",
+      "to_table": "territories",
+      "to_column": "SalesTerritoryKey",
+      "cardinality": "many-to-one",
+      "join_type": "LEFT JOIN",
+      "active": true,
+      "match_rate": 1.0
+    }
+  ]
+}
