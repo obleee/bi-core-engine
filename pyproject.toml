@@ -11,11 +11,15 @@ dependencies = [
     "duckdb>=2.0.1",
     "fastexcel>=0.22.0",
     "google-genai>=3.9.0",
+    "groq>=1.7.0",
+    "pandas>=3.1.2",
+    "plotly>=7.3.0",
     "polars>=2.2.0",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
     "rich>=15.0.0",
     "sqlglot>=30.40.0",
+    "streamlit>=1.69.0",
 ]
 
 [project.scripts]

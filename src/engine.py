@@ -12,19 +12,19 @@ from datetime import date
 from pathlib import Path
 import duckdb
 from dotenv import load_dotenv
-from google import genai
-from google.genai import errors, types
+from groq import Groq
+from groq import APIStatusError, Groq
 
 from src.guardrails import SQLValidationError, validate_and_sanitize_sql
 from src.ingest import ingest_file
 from src.schemas import AnalyticalPlan, DatasetProfile
 
-load_dotenv()
-client = genai.Client(
-    api_key=os.environ.get("GEMINI_API_KEY"),
-    http_options=types.HttpOptions(timeout=10_000),  # 10s timeout per call
+load_dotenv(override=True)
+groq_client = Groq(
+    api_key=os.environ.get("GROQ_API_KEY"),
+    timeout=15.0,
 )
-MODEL_CANDIDATES = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
+MODEL_CANDIDATES = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b"]
 
 SYSTEM_PROMPT = """You are a Staff Data Analyst writing DuckDB SQL queries.
 Today's date is {today}.
@@ -44,21 +44,30 @@ Rules:
 """
 
 
-def _generate_with_fallback(contents, config: types.GenerateContentConfig):
-    """Tries primary and backup models across two fast passes on 429/503/504 errors."""
+def _generate_with_fallback(
+    system_prompt: str,
+    messages: list[dict[str, str]],
+    json_mode: bool = True,
+) -> str:
+    """Tries primary and backup Groq models across two fast passes on 429/503/504 errors."""
     last_err = None
+    full_messages = [{"role": "system", "content": system_prompt}, *messages]
+    kwargs = {"response_format": {"type": "json_object"}} if json_mode else {}
+
     for _ in range(2):
         for model_name in MODEL_CANDIDATES:
             try:
-                return client.models.generate_content(
+                resp = groq_client.chat.completions.create(
                     model=model_name,
-                    contents=contents,
-                    config=config,
+                    messages=full_messages,
+                    temperature=0,
+                    **kwargs,
                 )
-            except errors.APIError as e:
+                return resp.choices[0].message.content
+            except APIStatusError as e:
                 last_err = e
-                if e.code in {429, 503, 504}:
-                    print(f"  [!] {model_name} busy ({e.code}), failing over to next model...", flush=True)
+                if e.status_code in {429, 503, 504}:
+                    print(f"  [!] {model_name} busy ({e.status_code}), failing over to next model...", flush=True)
                     continue
                 raise
     raise last_err
@@ -80,29 +89,32 @@ def execute_duckdb(parquet_path: Path, safe_sql: str) -> tuple[list[str], list[t
 
 
 def ask_question(question: str, parquet_path: Path, profile: DatasetProfile, max_retries: int = 2) -> dict:
-    sys_instruction = SYSTEM_PROMPT.format(
-        today=date.today().isoformat(),
-        row_count=profile.row_count,
-        schema_json=profile.model_dump_json(indent=2),
+    schema_instruction = (
+        f"\n\nReturn ONLY a valid JSON object matching this schema:\n"
+        f"{json.dumps(AnalyticalPlan.model_json_schema(), indent=2)}"
+    )
+    sys_instruction = (
+        SYSTEM_PROMPT.format(
+            today=date.today().isoformat(),
+            row_count=profile.row_count,
+            schema_json=profile.model_dump_json(indent=2),
+        )
+        + schema_instruction
     )
 
-    conversation: list[types.Content] = [
-        types.Content(role="user", parts=[types.Part.from_text(text=question)])
+    conversation: list[dict[str, str]] = [
+        {"role": "user", "content": question}
     ]
 
     last_error = None
     for attempt in range(max_retries + 1):
-        print(f"  [1/3] Generating SQL via Gemini (attempt {attempt + 1})...", flush=True)
-        response = _generate_with_fallback(
-            contents=conversation,
-            config=types.GenerateContentConfig(
-                system_instruction=sys_instruction,
-                response_mime_type="application/json",
-                response_schema=AnalyticalPlan,
-                temperature=0.0,
-            ),
+        print(f"  [1/3] Generating SQL via Groq (attempt {attempt + 1})...", flush=True)
+        raw_plan = _generate_with_fallback(
+            system_prompt=sys_instruction,
+            messages=conversation,
+            json_mode=True,
         )
-        plan: AnalyticalPlan = response.parsed
+        plan: AnalyticalPlan = AnalyticalPlan.model_validate_json(raw_plan)
 
         try:
             print("  [2/3] Validating & executing DuckDB SQL...", flush=True)
@@ -111,19 +123,22 @@ def ask_question(question: str, parquet_path: Path, profile: DatasetProfile, max
 
             print("  [3/3] Generating summary insight...", flush=True)
             preview_data = [dict(zip(columns, r)) for r in rows[:30]]
-            insight_resp = _generate_with_fallback(
-                contents=(
-                    f"Question: {question}\n"
-                    f"Total rows returned: {len(rows)}\n"
-                    f"Data sample: {json.dumps(preview_data, default=str)}"
+            insight_text = _generate_with_fallback(
+                system_prompt=(
+                    "Summarize the query results in 2-3 direct, data-backed sentences. "
+                    "Highlight top values, trends, or anomalies. Do not mention SQL."
                 ),
-                config=types.GenerateContentConfig(
-                    system_instruction=(
-                        "Summarize the query results in 2-3 direct, data-backed sentences. "
-                        "Highlight top values, trends, or anomalies. Do not mention SQL."
-                    ),
-                    temperature=0.2,
-                ),
+                messages=[
+                    {
+                        "role": "user",
+                        "content": (
+                            f"Question: {question}\n"
+                            f"Total rows returned: {len(rows)}\n"
+                            f"Data sample: {json.dumps(preview_data, default=str)}"
+                        ),
+                    }
+                ],
+                json_mode=False,
             )
 
             return {
@@ -131,7 +146,7 @@ def ask_question(question: str, parquet_path: Path, profile: DatasetProfile, max
                 "safe_sql": safe_sql,
                 "columns": columns,
                 "rows": rows,
-                "insight": insight_resp.text,
+                "insight": insight_text,
                 "attempts": attempt + 1,
             }
 
@@ -139,17 +154,13 @@ def ask_question(question: str, parquet_path: Path, profile: DatasetProfile, max
             last_error = str(err)
             print(f"  [!] SQL error on attempt {attempt + 1}: {last_error} — retrying...", flush=True)
             conversation.append(
-                types.Content(role="model", parts=[types.Part.from_text(text=plan.model_dump_json())])
+                {"role": "assistant", "content": plan.model_dump_json()}
             )
             conversation.append(
-                types.Content(
-                    role="user",
-                    parts=[
-                        types.Part.from_text(
-                            text=f"Your SQL failed with error: {last_error}. Fix the SQL and return a valid AnalyticalPlan."
-                        )
-                    ],
-                )
+                {
+                    "role": "user",
+                    "content": f"Your SQL failed with error: {last_error}. Fix the SQL and return a valid JSON AnalyticalPlan.",
+                }
             )
 
     raise RuntimeError(f"Failed after {max_retries + 1} attempts. Last error: {last_error}")
